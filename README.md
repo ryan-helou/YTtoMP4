@@ -45,4 +45,4 @@ cd YTtoMP4
 ./run.sh
 ```
 
-It opens in your browser and listens on your local network too, so your phone can use it over the same Wi-Fi. The Chrome extension is in `extension/` and loads unpacked.
+That works on macOS and Linux, and on Windows through WSL. The script checks what it needs and tells you exactly what to install if something is missing. It opens in your browser and listens on your local network too, so your phone can use it over the same Wi-Fi. The Chrome extension is in `extension/` and loads unpacked.
